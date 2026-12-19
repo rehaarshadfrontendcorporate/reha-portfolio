@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Reha Arshad — BS Computer Science student, front-end development intern and aspiring IT professional.">
+<title>Reha Arshad | Portfolio</title>
+<style>
+:root{--ink:#182238;--muted:#647087;--navy:#17264a;--blue:#4263ad;--pink:#e84b83;--pale:#fff0f5;--bg:#f7f8fc;--line:#e7eaf1;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,91%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:24px}.logo{font-weight:800;letter-spacing:.3px;color:var(--navy);font-size:1.12rem}.logo span{color:var(--pink)}
+.navlinks{display:flex;gap:25px;flex-wrap:wrap;color:#536078;font-size:.92rem}.navlinks a:hover{color:var(--pink)}
+.hero{background:radial-gradient(circle at 85% 20%,#3e5794 0,transparent 30%),linear-gradient(125deg,#17264a,#263d70);color:#fff;padding:92px 0 88px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:55px;align-items:center}
+.kicker{display:inline-block;color:#ffd7e4;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 13px;border-radius:99px;font-size:.8rem;letter-spacing:1.3px;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(2.8rem,6vw,4.7rem);line-height:1.05;letter-spacing:-2px;margin:20px 0 18px}
+.hero p{max-width:650px;color:#e4eaf7;font-size:1.08rem;margin:0}
+.hero .name-accent{color:#ff9fbd}
+.ctas{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 19px;border-radius:10px;background:var(--pink);color:#fff;font-weight:700;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn.outline{background:transparent;border:1px solid #aebbd6}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:28px;text-align:center;box-shadow:0 20px 55px rgba(0,0,0,.14)}
+.avatar{height:112px;width:112px;border-radius:28px;margin:0 auto 16px;display:grid;place-items:center;background:linear-gradient(135deg,#ffd7e4,#f28aae);color:#7b2448;font-size:2.2rem;font-weight:800}
+.hero-card h2{margin:0;font-size:1.35rem}.hero-card p{font-size:.9rem;margin:5px 0 0;color:#e6eaf4}
+.quickfacts{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.quickfacts span{font-size:.82rem;color:#e5eaf5;border-left:2px solid #f28aae;padding-left:9px}
+section{padding:76px 0}.section-head{margin-bottom:28px}.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:1.8px;color:var(--pink);font-weight:800}.section-title{font-size:2.05rem;line-height:1.2;color:var(--navy);margin:7px 0}.section-sub{color:var(--muted);margin:0;max-width:700px}
+.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:20px}.panel,.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 10px 28px rgba(24,34,56,.035)}
+.panel p{margin:0;color:#536078}.focus-list{display:grid;gap:12px}.focus-item{display:flex;gap:12px;align-items:flex-start}.dot{height:10px;width:10px;border-radius:50%;background:var(--pink);margin-top:9px;flex:none}.focus-item strong{display:block;color:var(--navy)}.focus-item small{color:var(--muted)}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card h3{margin:0 0 5px;color:var(--navy);font-size:1.15rem}.meta{color:var(--pink);font-weight:700;font-size:.9rem}.card p{color:#59657a;margin:10px 0 0}.card ul{color:#59657a;padding-left:20px;margin:12px 0 0}
+.skills{display:flex;flex-wrap:wrap;gap:11px}.skill{padding:10px 15px;border:1px solid #e6e9f1;background:#fff;border-radius:11px;color:#34415a;font-weight:600}.skill.primary{background:var(--pale);border-color:#f7c6d7;color:#9c3157}
+.timeline{display:grid;gap:16px}.timeline .card{position:relative}.timeline .card:before{content:"";position:absolute;left:-1px;top:25px;bottom:25px;width:3px;border-radius:3px;background:var(--pink)}
+.education-card{display:grid;grid-template-columns:1fr auto;gap:15px;align-items:start}.date{white-space:nowrap;color:var(--muted);font-size:.88rem}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:15px}.text-link{color:var(--blue);font-weight:700;border-bottom:1px solid #bdc9e4}.text-link:hover{color:var(--pink)}
+.contact{background:#eef1f8}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:25px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}.contact-box p{color:var(--muted);margin:5px 0}.contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.contact-links a{padding:8px 12px;border-radius:9px;background:#f3f5fa;color:var(--navy);font-size:.9rem;font-weight:700}
+footer{text-align:center;padding:25px;color:#7b8495;font-size:.88rem}
+@media(max-width:760px){nav{padding:15px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:13px}.hero{padding:65px 0}.hero-grid,.about-grid,.two-col{grid-template-columns:1fr}.hero-grid{gap:32px}.education-card{grid-template-columns:1fr}.date{white-space:normal}.contact-box{align-items:flex-start;flex-direction:column}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+<a class="logo" href="#home">REHA<span>.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+<div>
+<span class="kicker">BS Computer Science · Aspiring IT Professional</span>
+<h1>Hi, I'm <span class="name-accent">Reha Arshad.</span></h1>
+<p>A motivated Computer Science student at Lahore College for Women University, with hands-on front-end development internship experience and a strong interest in technology, web development, and continuous learning.</p>
+<div class="ctas"><a class="btn" href="#contact">Get in Touch</a><a class="btn outline" href="https://github.com/rehaarshadfrontendcorporate" target="_blank" rel="noopener">Visit GitHub ↗</a></div>
+<div class="quickfacts"><span>Lahore, Pakistan</span><span>Front-End Development</span><span>Open to Learning</span></div>
+</div>
+<div class="hero-card"><div class="avatar">RA</div><h2>Reha Arshad</h2><p>Computer Science Student</p><p>Lahore College for Women University</p></div>
+</div></section>
+
+<section id="about"><div class="container">
+<div class="section-head"><span class="eyebrow">Introduction</span><h2 class="section-title">About Me</h2><p class="section-sub">A little about my academic journey and professional interests.</p></div>
+<div class="about-grid">
+<div class="panel"><p>I am a detail-oriented BS Computer Science student at Lahore College for Women University. I have gained practical exposure to front-end web development through a six-week internship at DevelopersHub Corporation. Alongside my studies, I have developed organizational, administrative, and accounting skills through my work at Royal Academy. I enjoy learning new technologies, improving my problem-solving abilities, and building a strong foundation for a career in IT.</p></div>
+<div class="panel focus-list">
+<div class="focus-item"><span class="dot"></span><div><strong>Technology</strong><small>Web development and IT</small></div></div>
+<div class="focus-item"><span class="dot"></span><div><strong>Professional Growth</strong><small>Learning, teamwork and communication</small></div></div>
+<div class="focus-item"><span class="dot"></span><div><strong>Future Goal</strong><small>Continue higher education and grow as an IT professional</small></div></div>
+</div>
+</div></div></section>
+
+<section id="skills" style="background:#fff"><div class="container">
+<div class="section-head"><span class="eyebrow">What I Work With</span><h2 class="section-title">Skills</h2><p class="section-sub">Skills developed through my studies, internship, and work experience.</p></div>
+<div class="skills">
+<span class="skill primary">HTML</span><span class="skill primary">CSS</span><span class="skill">MS Excel</span><span class="skill">MS Word</span><span class="skill">Digital Marketing</span><span class="skill">Team Management</span><span class="skill">Communication</span><span class="skill">Problem-Solving</span>
+</div>
+</div></section>
+
+<section id="experience"><div class="container">
+<div class="section-head"><span class="eyebrow">My Journey</span><h2 class="section-title">Experience</h2><p class="section-sub">Practical experience and responsibilities.</p></div>
+<div class="timeline">
+<article class="card"><div class="meta">May 2026 – June 2026 · Remote Internship</div><h3>Front-End Development Intern</h3><p><strong>DevelopersHub Corporation · Lahore, Pakistan</strong></p><ul><li>Completed a six-week intensive front-end development internship.</li><li>Used HTML and CSS fundamentals to build and refine web page layouts and UI elements.</li><li>Worked on assigned tasks with the development team and strengthened practical coding and problem-solving skills.</li><li>Received recognition for performance and contributions.</li></ul></article>
+<article class="card"><div class="meta">October 2023 – Present</div><h3>Admin & Accountant</h3><p><strong>Royal Academy · Lahore, Pakistan</strong></p><ul><li>Manage administrative operations and daily financial records.</li><li>Coordinate with teams to support smooth organizational workflows.</li><li>Maintain records using MS Excel and MS Word.</li></ul></article>
+</div>
+</div></section>
+
+<section id="education" style="background:#fff"><div class="container">
+<div class="section-head"><span class="eyebrow">Academic Background</span><h2 class="section-title">Education</h2></div>
+<div class="timeline">
+<div class="card education-card"><div><h3>Bachelor of Science in Computer Science (BSCS)</h3><p>Lahore College for Women University, Lahore, Pakistan</p></div><div class="date">October 2023 – Present</div></div>
+<div class="card education-card"><div><h3>Intermediate (ICS)</h3><p>Govt. Graduate College for Women, Baghbanpura, Lahore</p></div><div class="date">2020 – 2022</div></div>
+<div class="card education-card"><div><h3>Matriculation</h3><p>WAPDA Girls High School, Lahore</p></div><div class="date">2018 – 2020</div></div>
+</div>
+</div></section>
+
+<section id="certifications"><div class="container">
+<div class="section-head"><span class="eyebrow">Learning & Development</span><h2 class="section-title">Certifications</h2></div>
+<div class="two-col">
+<div class="card"><h3>Front-End Development</h3><div class="meta">DevelopersHub Corporation · 2026</div><p>Six-week Internship Certificate of Achievement.</p></div>
+<div class="card"><h3>MS Office</h3><div class="meta">Private Institute</div><p>Training in Microsoft Office tools.</p></div>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="container">
+<div class="contact-box"><div><span class="eyebrow">Connect With Me</span><h2 class="section-title">Let's get in touch.</h2><p>I'm interested in learning opportunities, collaboration, and professional growth in technology.</p>
+<div class="contact-links">
+<a href="mailto:m.hamza009914@gmail.com">Email</a>
+<a href="https://github.com/rehaarshadfrontendcorporate" target="_blank" rel="noopener">GitHub ↗</a>
+<a href="https://linkedin.com/in/reha-arshad-767161404" target="_blank" rel="noopener">LinkedIn ↗</a>
+</div></div><a class="btn" href="mailto:m.hamza009914@gmail.com">Send an Email</a></div>
+</div></section>
+</main>
+<footer>© 2026 Reha Arshad · Personal Portfolio</footer>
+</body></html>
